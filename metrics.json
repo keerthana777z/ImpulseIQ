@@ -1,0 +1,21 @@
+{
+  "accuracy": 0.9988,
+  "precision": 1.0,
+  "recall": 0.9,
+  "feature_importance": {
+    "spend_spike": 0.2711017150903001,
+    "pressure_spend": 0.26634569531102614,
+    "normalized_amount": 0.1641397179035401,
+    "spend_deviation": 0.16186486695515206,
+    "end_of_month": 0.10080600841207174,
+    "hour": 0.008953573086478232,
+    "txn_gap_hours": 0.007488108039960171,
+    "late_night": 0.005401415296401349,
+    "time_risk": 0.004806403112253954,
+    "category_enc": 0.0039903194608194035,
+    "is_weekend": 0.0016923299821585218,
+    "morning": 0.001610836894530014,
+    "high_risk_category": 0.0011905604464120614,
+    "evening": 0.0006084500088961324
+  }
+}
